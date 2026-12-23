@@ -12,7 +12,7 @@ Open your app's repository in a coding agent with web access and permission to e
 Install GDPR Implementor for my user account and use it now on the app open in this workspace.
 
 Read the attached SKILL.md, or fetch this exact file if no attachment is present:
-https://raw.githubusercontent.com/1defimaster/gdpr-implementor/389cd666db480175d9384401f7e5685ed4e0a955/skills/gdpr-implementor/SKILL.md
+https://raw.githubusercontent.com/1defimaster/gdpr-implementor/8a58180384c58d5cbabba724dd90562bb840f21e/skills/gdpr-implementor/SKILL.md
 
 Check that it is the gdpr-implementor Markdown skill. Copy only that file into your documented personal skills directory as gdpr-implementor/SKILL.md. Common roots are ~/.agents/skills for Codex, ~/.claude/skills for Claude Code and ~/.cursor/skills for Cursor. Reuse an identical copy. Do not overwrite a different copy, change unrelated settings or bypass permissions. If persistent installation is unavailable, use the supplied instructions directly in this session. Report which happened. If you cannot read the skill, ask me to attach it.
 
